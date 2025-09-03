@@ -1,11 +1,12 @@
 # avx2-test
 
-See:
+Some useful links:
 1. https://en.wikipedia.org/wiki/Advanced_Vector_Extensions
 2. https://stackoverflow.com/questions/59146296/what-is-the-difference-between-avx2-and-avx-512
 3. https://www.intel.com/content/www/us/en/docs/intrinsics-guide/index.html
 4. AVX\_VNNI and AVX512\_VNNI: https://en.wikichip.org/wiki/x86/avx512_vnni
-4. Search for "dpbusd" on the Intrinsics reference for AVX_VNNI instructions.
+5. Search for "dpbusd" on the Intrinsics reference for AVX_VNNI instructions.
+6. https://www.intel.com/content/www/us/en/developer/articles/guide/deep-learning-with-avx512-and-dl-boost.html
 
 ## Check compatibility
 
